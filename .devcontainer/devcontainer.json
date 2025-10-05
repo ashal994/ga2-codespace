@@ -1,0 +1,10 @@
+{
+  "name": "ga2-1cfd4b",
+  "image": "ghcr.io/devcontainers/features/python:1",
+  "features": {},
+  "postCreateCommand": "python3 -m pip install fastapi",
+  "extensions": [
+    "astral-sh.uv",
+    "ms-python.python"
+  ]
+}
